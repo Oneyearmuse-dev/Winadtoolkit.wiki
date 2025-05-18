@@ -8,7 +8,9 @@ This is toolkit only works on Active Directory Admin PCs (make sure you have RSA
 
 The shortcut file properties are: 
 
-''%SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -File "C:\Win IT Toolkit\Win AD IT Toolkit.ps1"''
+''
+%SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -File "C:\Win IT Toolkit\Win AD IT Toolkit.ps1"
+''
 
 The toolkit uses Explorer++ as an alternative File Explorer due to various different problems there is with Windows File Explorer.  Make sure you have download Explorer++ from [Explorer++ Download](https://explorerplusplus.com/download).  And created an Exp++ directory under the main file directory see below.
 
